@@ -1,8 +1,8 @@
 {
- "key": "163df81",
+ "key": "3a651323",
  "stars": 4,
- "contributions": 173,
- "repos": 32,
+ "contributions": 175,
+ "repos": 33,
  "followers": 1,
  "languages": [
   [
@@ -11,7 +11,7 @@
   ],
   [
    "JavaScript",
-   369193
+   595181
   ],
   [
    "TypeScript",
@@ -22,16 +22,16 @@
    215427
   ],
   [
-   "CSS",
-   68331
-  ],
-  [
-   "Swift",
-   24681
-  ],
-  [
    "Python",
-   24179
+   163021
+  ],
+  [
+   "CSS",
+   142995
+  ],
+  [
+   "HTML",
+   28755
   ]
  ],
  "days": [
@@ -141,14 +141,14 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 19,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 3
  },
  "pins": [
@@ -215,6 +215,15 @@
    "fork": false,
    "stars": 1,
    "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "antigravity-prism",
+   "url": "https://github.com/ndaju/antigravity-prism",
+   "text": "Chrome & Firefox MV3 extension for tracking Google Antigravity usage with an Obsidian Prism-inspired UI and local privacy-first Python bridge.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
    "topics": []
   },
   {
