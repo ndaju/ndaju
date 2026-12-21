@@ -1,8 +1,8 @@
 {
- "key": "46262cae",
+ "key": "eb2f7579",
  "stars": 4,
- "contributions": 175,
- "repos": 33,
+ "contributions": 179,
+ "repos": 35,
  "followers": 1,
  "languages": [
   [
@@ -10,28 +10,28 @@
    4577346
   ],
   [
+   "Java",
+   1509669
+  ],
+  [
    "JavaScript",
    595181
   ],
   [
    "TypeScript",
-   247651
+   300633
+  ],
+  [
+   "Python",
+   279770
   ],
   [
    "Lua",
    215427
   ],
   [
-   "Python",
-   163021
-  ],
-  [
    "CSS",
-   142995
-  ],
-  [
-   "HTML",
-   28755
+   171818
   ]
  ],
  "days": [
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 4,
     "day": 21,
     "today": true
    },
@@ -128,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 3
  },
  "pins": [
@@ -195,6 +195,24 @@
    "fork": false,
    "stars": 1,
    "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "AliTV-OS-Installer",
+   "url": "https://github.com/ndaju/AliTV-OS-Installer",
+   "text": "AliTV OS Installer — Rust + Bun + Liquid Glass UEFI USB/HDD installer for AliTV 2.1",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "alione-tv-suite",
+   "url": "https://github.com/ndaju/alione-tv-suite",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
    "topics": []
   },
   {
