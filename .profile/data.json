@@ -1,10 +1,14 @@
 {
- "key": "f4d8d092",
+ "key": "3138fd2b",
  "stars": 4,
- "contributions": 185,
- "repos": 36,
+ "contributions": 187,
+ "repos": 37,
  "followers": 1,
  "languages": [
+  [
+   "TypeScript",
+   9678230
+  ],
   [
    "C#",
    4577346
@@ -15,23 +19,19 @@
   ],
   [
    "JavaScript",
-   595181
-  ],
-  [
-   "TypeScript",
-   303111
+   765292
   ],
   [
    "Python",
    279770
   ],
   [
-   "Lua",
-   215427
+   "SCSS",
+   245117
   ],
   [
-   "CSS",
-   171818
+   "Lua",
+   215427
   ]
  ],
  "days": [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 31,
     "today": true
    },
@@ -140,7 +140,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 3
  },
  "pins": [
@@ -207,6 +207,15 @@
    "fork": false,
    "stars": 1,
    "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "excalidraw-tauri-ios",
+   "url": "https://github.com/ndaju/excalidraw-tauri-ios",
+   "text": "Offline ad-free Excalidraw desktop & iOS (Tauri v2 + Rust)",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
    "topics": []
   },
   {
